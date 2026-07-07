@@ -17,5 +17,3 @@ chroma_db/
 .DS_Store
 Thumbs.db
 
-# Data (large files)
-data/raw/*.pdf
